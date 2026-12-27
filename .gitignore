@@ -1,0 +1,28 @@
+# Local data and publishing secrets
+*.dpapi*
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.pem
+*.key
+*.har
+*.saz
+*.pcap*
+*.log
+.env
+.env.*
+local.properties
+# Build products
+/dist/
+**/bin/
+**/obj/
+*.apk
+*.idsig
+*.exe
+*.zip
+*.class
+.vs/
+.idea/
+.DS_Store
+Thumbs.db
